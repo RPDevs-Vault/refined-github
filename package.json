@@ -99,7 +99,7 @@
 		"dprint-plugin-malva": "^0.16.0",
 		"dprint-plugin-markup": "^0.27.3",
 		"dprint-plugin-yaml": "^0.6.0",
-		"eslint": "^10.10.0",
+		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-config-xo": "^3.0.1",
 		"eslint-formatter-unix": "^9.0.1",
